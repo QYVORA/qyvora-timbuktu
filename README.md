@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/timbuktu.png" alt="TIMBUKTU" width="240">
+</p>
+
 # Timbuktu
 
 > **Incident response & digital forensics framework.**
@@ -63,8 +67,7 @@ timbuktu assess case.sim.json
 ```
 
 The interactive console is retired and unavailable in this release. The
-per-tool TUI is excluded from builds (`//go:build ignore`) pending the redirect
-of qyvora-tui to the future AI orchestration layer; a bare invocation prints
+per-tool TUI is excluded from builds (`//go:build ignore`) per Decision D1 (2026-12-19): frameworks are one-shot CLIs and the interactive TUI belongs exclusively to qyvora-ai; a bare invocation prints
 CLI usage. Use the one-shot commands above.
 
 Machine-readable output:
